@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Ayaan Khan",
+    "email": "ayaan.khan@example.com",
+    "role": "Admin",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "name": "Meera Sharma",
+    "email": "meera.sharma@example.com",
+    "role": "Editor",
+    "status": "Inactive"
+  },
+  {
+    "id": 3,
+    "name": "Ravi Patel",
+    "email": "ravi.patel@example.com",
+    "role": "Viewer",
+    "status": "Active"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Das",
+    "email": "sneha.das@example.com",
+    "role": "Editor",
+    "status": "Active"
+  },
+  {
+    "id": 5,
+    "name": "Ankit Verma",
+    "email": "ankit.verma@example.com",
+    "role": "Viewer",
+    "status": "Inactive"
+  },
+  {
+    "id": 6,
+    "name": "Priya Yadav",
+    "email": "priya.yadav@example.com",
+    "role": "Admin",
+    "status": "Active"
+  },
+  {
+    "id": 7,
+    "name": "Harsh Vardhan",
+    "email": "harsh.vardhan@example.com",
+    "role": "Viewer",
+    "status": "Active"
+  },
+  {
+    "id": 8,
+    "name": "Kajal Mehta",
+    "email": "kajal.mehta@example.com",
+    "role": "Editor",
+    "status": "Inactive"
+  },
+  {
+    "id": 9,
+    "name": "Sahil Raina",
+    "email": "sahil.raina@example.com",
+    "role": "Admin",
+    "status": "Active"
+  },
+  {
+    "id": 10,
+    "name": "Neha Sinha",
+    "email": "neha.sinha@example.com",
+    "role": "Viewer",
+    "status": "Inactive"
+  },
+  {
+    "id": 11,
+    "name": "Arjun Nair",
+    "email": "arjun.nair@example.com",
+    "role": "Editor",
+    "status": "Active"
+  },
+  {
+    "id": 12,
+    "name": "Divya Kapoor",
+    "email": "divya.kapoor@example.com",
+    "role": "Viewer",
+    "status": "Active"
+  },
+  {
+    "id": 13,
+    "name": "Manoj Batra",
+    "email": "manoj.batra@example.com",
+    "role": "Admin",
+    "status": "Inactive"
+  },
+  {
+    "id": 14,
+    "name": "Shreya Iyer",
+    "email": "shreya.iyer@example.com",
+    "role": "Editor",
+    "status": "Active"
+  },
+  {
+    "id": 15,
+    "name": "Vikram Malhotra",
+    "email": "vikram.malhotra@example.com",
+    "role": "Viewer",
+    "status": "Inactive"
+  },
+  {
+    "id": 16,
+    "name": "Pooja Saxena",
+    "email": "pooja.saxena@example.com",
+    "role": "Admin",
+    "status": "Active"
+  },
+  {
+    "id": 17,
+    "name": "Rahul Choudhary",
+    "email": "rahul.choudhary@example.com",
+    "role": "Editor",
+    "status": "Inactive"
+  },
+  {
+    "id": 18,
+    "name": "Tanvi Joshi",
+    "email": "tanvi.joshi@example.com",
+    "role": "Viewer",
+    "status": "Active"
+  },
+  {
+    "id": 19,
+    "name": "Karan Oberoi",
+    "email": "karan.oberoi@example.com",
+    "role": "Editor",
+    "status": "Active"
+  },
+  {
+    "id": 20,
+    "name": "Simran Kaur",
+    "email": "simran.kaur@example.com",
+    "role": "Viewer",
+    "status": "Inactive"
+  }
+]
