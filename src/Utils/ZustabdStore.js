@@ -1,10 +1,12 @@
 import { create } from "zustand";
-import data from "../Utils/data.util.json";
+const data = JSON.parse(localStorage.getItem("users")) || [];
 
 export const useUserStore = create((set) => ({
   dataList: data,
   isModelOpen: false,
-  setDataList: (data) => set({ dataList: data }),
+  setDataList: (data) => set({ dataList: data },
+   
+  ),
   userInAPage: 8,
   currentPage: 1,
   setCurrentPage: (page) => set({ currentPage: page }),
@@ -15,18 +17,27 @@ export const useUserStore = create((set) => ({
   setModalType: (type) => set({ modalType: type }),
   searchQuery: "",
   setSearchQuery: (query) => set({ searchQuery: query }),
-  addUser: (user) =>
-    set((state) => ({
-      dataList: [...state.dataList, { ...user, id: state.dataList.length + 1 }],
-    })),
-  deleteUser: (id) =>
-    set((state) => ({
-      dataList: state.dataList.filter((user) => user.id !== id),
-    })),
+addUser: (user) =>
+  set((state) => {
+    const updatedList = [
+      ...state.dataList,
+      { ...user, id: state.dataList.length + 1 }
+    ];
+    localStorage.setItem("users", JSON.stringify(updatedList));
+    return { dataList: updatedList };
+  }),
+deleteUser: (id) =>
+  set((state) => {
+    const updatedList = state.dataList.filter((user) => user.id !== id);
+    localStorage.setItem("users", JSON.stringify(updatedList));
+    return { dataList: updatedList };
+  }),
   editUser: (id, data) =>
-    set((state) => ({
-      dataList: state.dataList.map((user) =>
+    set((state) => {
+      const updatedList = state.dataList.map((user) =>
         user.id === id ? { ...user, ...data } : user
-      ),
-    })),
+      )
+      localStorage.setItem("users", JSON.stringify(updatedList));
+      return { dataList: updatedList };
+    }),
 }));
